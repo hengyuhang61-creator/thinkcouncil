@@ -1,5 +1,7 @@
 # ThinkCouncil
 
+> **维护状态：退役（2026-12-02）。** 停止独立开发，保留既有听证记录、源码和评估证据。当前科研工具集中于 [RDE](https://github.com/hengyuhang61-creator/research-decision-engine) 与 [MachAtlas](https://github.com/hengyuhang61-creator/machatlas)。尚未执行 GitHub 正式归档。
+
 **把难题交给三种有出处的方法，再看最有力的反对意见。**
 
 ThinkCouncil 面向需要在证据不足、各选项后果不同的情况下作决定的人。输入开放问题和已有材料。系统从有出处的方法库里选取三种方法，比较选项，让各视角质询具体判断，最后给出综合建议、最强反对意见、待查证据和重新考虑的条件。
