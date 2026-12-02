@@ -1,5 +1,7 @@
 # ThinkCouncil
 
+> **Maintenance status: retired (2026-12-02).** Independent development is discontinued. Existing recorded hearings, source, and evaluation evidence are retained for reference. Current research tooling focuses on [Research Decision Engine](https://github.com/hengyuhang61-creator/research-decision-engine) and [MachAtlas](https://github.com/hengyuhang61-creator/machatlas). This repository is not yet GitHub-archived.
+
 **Put a difficult decision through three methods, then read the strongest objection.**
 
 ThinkCouncil is for people reviewing decisions where the evidence is incomplete and the consequences differ across options. Bring an open question and any evidence you can identify. The model chooses three methods from a sourced library, compares options, cross-examines its own first-round arguments, and returns a recommendation with dissent, missing facts and a reconsideration trigger.
